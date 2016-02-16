@@ -12,11 +12,12 @@ Welcome to a wiki!
 * Setting up a fresh dev workstation 
   * Dev Tools
     * xcode
-    * NPM
-    * RVM
-    * brew
+    * [brew](http://brew.sh/) 
+    * Node/NPM
+    * [RVM](https://rvm.io/)
+      * [bundler](http://bundler.io/)
   * Adobe Creative Cloud 
   * Preferences
     * Coming from Windows/Linux
-      * Keyboard Mapping - Karabiner preferences 
+      * Keyboard Mapping - [Karabiner](https://pqrs.org/osx/karabiner/) preferences 
   * 
