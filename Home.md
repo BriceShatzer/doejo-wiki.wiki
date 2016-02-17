@@ -12,7 +12,8 @@ Welcome to a wiki!
 * Setting up a fresh dev workstation 
   * Dev Tools
     * xcode
-    * [brew](http://brew.sh/) 
+    * [brew](http://brew.sh/)
+    * [composer](https://getcomposer.org/) 
     * Node/NPM
     * [RVM](https://rvm.io/)       
       * [Global gem install with RVM](https://rvm.io/gemsets/global)
