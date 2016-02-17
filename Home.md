@@ -22,4 +22,4 @@ Welcome to a wiki!
   * Preferences
     * Coming from Windows/Linux
       * Keyboard Mapping - [Karabiner](https://pqrs.org/osx/karabiner/) preferences 
-  * 
+  * Safari - [Enable Dev tools](https://developer.apple.com/library/safari/documentation/AppleApplications/Conceptual/Safari_Developer_Guide/GettingStarted/GettingStarted.html)
