@@ -14,7 +14,8 @@ Welcome to a wiki!
     * xcode
     * [brew](http://brew.sh/) 
     * Node/NPM
-    * [RVM](https://rvm.io/)
+    * [RVM](https://rvm.io/)       
+      * [Global gem install with RVM](https://rvm.io/gemsets/global)
       * [bundler](http://bundler.io/)
   * Adobe Creative Cloud 
   * Preferences
