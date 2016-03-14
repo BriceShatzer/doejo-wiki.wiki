@@ -19,3 +19,7 @@ Welcome to a wiki!
 
 * Code Guide / Standards
   * the file code_guide.pdf has been added to the wiki repo. Borrowed from a client code guide we started
+
+* General Info
+  * Work from home [Google Hangout](https://plus.google.com/hangouts/_/doejo.com/daily-stand-ups?authuser=0)
+  * 
