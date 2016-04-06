@@ -19,6 +19,9 @@ Welcome to a wiki!
       * [Global gem install with RVM](https://rvm.io/gemsets/global)
       * [bundler](http://bundler.io/)
   * Adobe Creative Cloud 
+  * 1password
+  * The Noun Project  
+  FYI we have a paid subscription to the noun project. This allows you to legally use any icon on the noun project without attribution. It also allows you to use the desktop app which lets you search and drag and drop icons into photoshop, illustrator, etc. https://doejo.slack.com/archives/design/p1459955766000005 - https://thenounproject.com/for-mac/
   * Preferences
     * Coming from Windows/Linux
       * Keyboard Mapping - [Karabiner](https://pqrs.org/osx/karabiner/) preferences 
