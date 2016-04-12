@@ -25,4 +25,4 @@ Welcome to a wiki!
 
 * General Info
   * Work from home [Google Hangout](https://plus.google.com/hangouts/_/doejo.com/daily-stand-ups?authuser=0)
-  * 
+  * Setting up and using office printer & scanner
