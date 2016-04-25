@@ -11,6 +11,9 @@ Welcome to a wiki!
     * [RVM](https://rvm.io/)       
       * [Global gem install with RVM](https://rvm.io/gemsets/global)
       * [bundler](http://bundler.io/)
+  * Getting a local environment setup
+    * Vagrant/Homestead
+    * MAMP/WAMP
   * Adobe Creative Cloud 
   * 1password
   * The Noun Project  
