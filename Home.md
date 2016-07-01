@@ -27,6 +27,7 @@ Welcome to a wiki!
   * the file code_guide.pdf has been added to the wiki repo. Borrowed from a client code guide we started
 
 * General Info
+  * "Tools" [Google doc](https://docs.google.com/spreadsheets/d/1q-KO4a-CV2lGLnv6jzto3q6EK6kMhX0pcwv7fTGw-ts/edit?ts=56b90176)
   * Work from home [Google Hangout](https://plus.google.com/hangouts/_/doejo.com/daily-stand-ups?authuser=0)
   * Setting up and using office printer & scanner
 
